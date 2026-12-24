@@ -7,6 +7,8 @@
   :serial t
   :pathname "src"
   :components ((:file "package")
+               (:file "linear-algebra")
+               (:file "active-set")
                (:file "qp"))
   :in-order-to ((test-op (test-op "optimize-backend-qp/tests"))))
 
